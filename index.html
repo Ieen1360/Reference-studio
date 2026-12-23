@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11131a"><link rel="manifest" href="manifest.webmanifest">
+<title>Reference Studio</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">✳</span><div><b>Reference Studio</b><small>Seu caderno visual de criação</small></div></div><div class="top-actions"><button id="settingsBtn" class="ghost">⚙ Configurações</button><button id="newProject" class="primary">＋ Projeto</button></div></header>
+<div class="app">
+<aside class="sidebar"><div class="side-title">WORKSPACE</div><button class="nav active" data-view="projects">▦ Projetos</button><button class="nav" data-view="all">▧ Referências</button><div class="side-title">PROJETOS</div><div id="projectList"></div><div class="local-note">● Salvo neste dispositivo</div></aside>
+<main id="main"><section class="welcome"><div class="hero-icon">✳</div><h1>Seu espaço de referências.</h1><p>Crie um projeto, reúna imagens, vídeos, ideias e instruções. Depois, organize tudo para consultar durante o desenvolvimento no Roblox.</p><button class="primary" id="welcomeNew">Criar primeiro projeto</button></section></main>
+</div>
+<dialog id="projectDialog"><form method="dialog" id="projectForm"><h2>Novo projeto</h2><label>Nome<input id="projectName" maxlength="70" placeholder="Ex.: Poderes do meu jogo" required></label><label>Descrição<textarea id="projectDesc" rows="3" placeholder="Sobre o que é este projeto?"></textarea></label><div class="actions"><button class="ghost">Cancelar</button><button class="primary" value="create">Criar projeto</button></div></form></dialog>
+<dialog id="settingsDialog"><form method="dialog" id="settingsForm"><h2>Configurações</h2><label>Visual do aplicativo<select id="viewMode"><option value="classic">Clássico — lista e documentos</option><option value="canvas">Canvas — Obsidian + Milanote</option></select></label><p class="small">Você pode alternar quando quiser. Seus projetos e referências permanecem os mesmos.</p><hr><h3>Conexão MCP / sincronização</h3><label>Endereço do servidor<input id="serverUrl" placeholder="https://seu-servidor.exemplo.com"></label><label>Token de acesso<input id="serverToken" type="password" placeholder="Token configurado no servidor"></label><div class="actions"><button type="button" class="ghost" id="testConnection">Testar conexão</button><button type="button" class="ghost" id="syncNow">Sincronizar</button></div><p id="connectionStatus" class="small">Configure o servidor para habilitar sincronização.</p><div class="actions"><button class="ghost">Fechar</button><button class="primary" id="saveSettings" value="save">Salvar configurações</button></div></form></dialog>
+<input id="filePicker" type="file" accept="image/*,video/*,.pdf,.txt,.lua,.json" multiple hidden>
+<script src="app.js"></script>
+</body></html>

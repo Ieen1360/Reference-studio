@@ -1,0 +1,9 @@
+{
+  "name": "Reference Studio",
+  "short_name": "Reference Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11131a",
+  "theme_color": "#11131a",
+  "icons": []
+}
